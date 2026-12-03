@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accordion - Sanfona</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="accordion accordion-flush" id="accordionFaq">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta1" aria-expanded="true" aria-controls="pergunta1">
+            1. Qual a diferença entre HTTP e HTTPS? 
+          </button>
+        </h2>
+        <div id="pergunta1" class="accordion-collapse collapse show" data-bs-parent="accordionFaq">
+          <div class="accordion-body">
+            O HTTP transmite dados sem criptografia, enquanto o HTTPS protege as informações por meio de criptografia SSL/TLS.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta2" aria-expanded="false" aria-controls="pergunta2">
+            2. Qual é a função do Firewall em um site? 
+          </button>
+        </h2>
+        <div id="pergunta2" class="accordion-collapse collapse" data-bs-parent="accordionFaq">
+          <div class="accordion-body">
+            O Firewall filtra o tráfego de entrada e saída, bloqueando acessos maliciosos.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta3" aria-expanded="false" aria-controls="pergunta3">
+            3. Por que é importante realizar backups?
+          </button>
+        </h2>
+        <div id="pergunta3" class="accordion-collapse collapse" data-bs-parent="accordionFaq">
+          <div class="accordion-body">
+            Os backups permitem recuperar os arquivos e dados do site em caso de falhas, ataques ou perdas de informações.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
